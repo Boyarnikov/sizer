@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disk-sizer-iboyarnikov"
+version = "0.1.0"
+description = "Классификатор и измеритель данных на диске"
+readme = "readme.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+sizer = "sizer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sizer*"]
+
+[tool.ruff]
+extend-exclude = ["demo"]
+
+[tool.pytest.ini_options]
+norecursedirs = ["demo"]
